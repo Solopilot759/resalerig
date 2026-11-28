@@ -1,0 +1,82 @@
+# Transcribed from Jumia Nigeria listing pages, 27 November 2026.
+# model|processor|generation|gen_source|ramGB|storage|screen|graphics|price_ngn|url_path
+# gen_source: t = generation stated in the listing title, m = inferred from the model number
+HP EliteBook 840 G5|Core i5|8|m|16|ssd-256|14|integrated|490000|hp-elitebook-840-g5-touchscreen-core-i5-16gb-ram256gb-ssdbacklit-keyboardfp-reader-win-11-probag-260415893.html
+HP EliteBook 840 G6|Core i5|8|m|8|ssd-256|14|integrated|450000|hp-elitebook-840-g6-touchscreen-core-i5-8gb-ram256gb-ssdbacklit-keyboardwindows-11-probag-289080727.html
+Dell Latitude 7490|Core i5|8|m|16|ssd-256|14|integrated|430000|dell-latitude-7490-intel-core-i5-16gb-ram256gb-ssd-backlight-keyboardwin-11-probag-418828831.html
+HP EliteBook 840 G7|Core i5|10|t|16|ssd-256|14|integrated|510000|hp-elitebook-840-g7-1oth-gen-touchscreen-core-i5-16gb-ram256gb-ssdbacklit-keyboardwindows-11-probag-311057828.html
+HP EliteBook 840 G6|Core i7|8|m|8|ssd-256|14|integrated|500000|hp-elitebook-840-g6-intel-core-i7-8gb-ram-256gb-ssd-backlit-keyboard-11-probag-260415631.html
+Dell Latitude 7490|Core i7|8|m|16|ssd-512|14|integrated|520000|dell-latitude-7490-intel-core-i7-16gb-ram-512gb-ssdbacklight-keyboardwin-11probag-270594558.html
+Dell Latitude 7300|Core i5|8|m|16|ssd-256|13|integrated|450000|dell-latitude-7300-touchscreen-intel-core-i5-256gb-ssd16gb-ram-backlight-keyboardwin-11-probag-374138886.html
+HP EliteBook 830 G6|Core i5|8|m|8|ssd-256|13|integrated|450000|hp-elitebook-830-g6-touchscreen-core-i5-8gb-ram256gb-ssdbacklit-keyboardwins-11-probagmouse-374138757.html
+HP EliteBook 840 G5|Core i5|8|m|16|ssd-1000|14|integrated|610000|hp-elitebook-840-g5-touchscreen-core-i5-16gb-ram1tb-ssdbacklit-keyboardfp-reader-win-11-probag-374138826.html
+Dell Latitude 7300|Core i5|8|m|8|ssd-256|13|integrated|420000|dell-latitude-7300-touchscreen-intel-core-i5-256gb-ssd8gb-ram-backlight-keyboardwin-11-probag-374138725.html
+Dell Latitude 5310|Core i5|10|m|16|ssd-256|13|integrated|480000|latitude-5310-intel-core-i5-256-ssd16gb-ram-backlight-keyboardwin-11probag-dell-mpg11910469.html
+HP EliteBook 840 G5|Core i5|8|m|16|ssd-256|14|integrated|460000|elitebook-840-g5-intel-core-i5-16gb-ram256-ssdbacklit-keyboardfp-reader-windows-10-pro-bag-hp-mpg12018777.html
+HP EliteBook 840 G6|Core i5|8|m|16|ssd-256|14|integrated|490000|hp-elitebook-840-g6-touchscren-intel-core-i5-16gb-ram256ssdbacklit-keyboard-fp-reader-windows-11-pro-bag-419747904.html
+HP EliteBook 840 G6|Core i5|8|m|8|ssd-256|14|integrated|460000|hp-elitebook-840-g6-intel-core-i5-8gb-ram256-ssdbacklit-keyboardfp-reader-win-11-pro-laptop-bag-308765684.html
+HP EliteBook 840 G6|Core i5|8|m|16|ssd-256|14|integrated|460000|hp-elitebook-840-g6-intel-core-i5-16gb-ram256-ssdbacklit-keyboardfp-reader-win-11-pro-laptop-bag-213288491.html
+HP EliteBook 840 G6|Core i5|8|m|8|ssd-256|14|integrated|420000|elitebook-840-g6-intel-core-i5-8gb-ram256-ssdbacklit-keyboardfp-reader-win-11-pro-laptop-bag-hp-mpg6920927.html
+HP EliteBook 840 G5|Core i5|8|m|8|ssd-256|14|integrated|420000|hp-elitebook-840-g5-intel-core-i5-8gb-ram256-ssdbacklit-keyboardfp-reader-windows-11-pro-bag-361018822.html
+HP EliteBook 840 G6|Core i5|8|m|16|ssd-256|14|integrated|520000|elitebook-840-g6-intel-core-i5-touchscreen-face-id-16gb-ram256-ssdbacklit-keyboardfp-win-11-pro-hp-mpg11500310.html
+Dell Latitude 7390|Core i5|8|m|8|ssd-256|13|integrated|400000|latitude-7390-intel-core-i5-touchscreen-256gb-ssd8gb-ram-backlight-keyboardwin-11probag-dell-mpg12007196.html
+Dell Latitude 7390|Core i5|8|m|8|ssd-256|13|integrated|420000|dell-latitude-7390-intel-core-i5-touchscreen-256gb-ssd8gb-ram-backlight-keyboardwin-11probag-419723640.html
+Dell Latitude 5400|Core i5|8|m|16|ssd-256|14|integrated|600000|latitude-5400-touchscreen-intel-core-i5-256gb-ssd16gb-ram-keyboard-backlit-win-11-pro-bag-dell-mpg9142872.html
+Dell Latitude 7400|Core i5|8|m|16|ssd-256|14|integrated|560000|dell-latitude-7400-x360-touchscreen-intel-core-i5-256gb-ssd-16gb-ram-backlit-keyboard-win-11-pro-laptop-stand-419530640.html
+Dell Latitude 7490|Core i5|8|m|8|ssd-256|14|integrated|420000|latitude-7490-touchscreen-intel-core-i5-256gb-ssd8gb-ram-backlight-keyboardwin-11-probag-dell-mpg11995360.html
+Dell Latitude 5400|Core i5|8|m|16|ssd-256|14|integrated|540000|latitude-5400-touchscreen-intel-core-i5-256gb-ssd-16gb-rambacklight-keyboard-win-11probag-dell-mpg11491095.html
+Dell Latitude 7490|Core i7|8|m|8|ssd-256|14|integrated|450000|latitude-7490-touchscreen-intel-core-i7-256gb-ssd-8gb-rambacklight-keyboard-win-11-probag-dell-mpg12071820.html
+HP EliteBook x360|Core i5|8|t|8|ssd-512|13|integrated|609000|hp-elitebook-x360-touch-intel-core-i5-8th-gen-8gb-ram-512gb-ssd-backlit-keyboard-fingerprint-sensor-windows-11-pro-bag-419301403.html
+HP EliteBook 840 G8|Core i5|11|t|16|ssd-512|14|integrated|650000|hp-elitebook-840-g8-11th-gen-intel-core-i5-512gb-ssd16gb-ram-touchscreen-backlit-keyboardfp-reader-windows-11-pro-bag-419354876.html
+HP EliteBook 840 G6|Core i5|8|t|16|ssd-512|14|integrated|480000|hp-elitebook-840-g6-laptop-intel-core-i5-8th-gen-16gb-ram-512gb-ssd-14-fhd-display-backlit-keyboard-fingerprint-reader-windows-11-pro-free-laptop-bag-420097306.html
+Dell Latitude 5300|Core i5|8|t|8|ssd-256|13|integrated|420000|dell-latitude-5300-13.3-inch-touchscreen-intel-core-i5-8th-gen-8gb-ram-256gb-ssd-windows-11-pro-419789819.html
+HP EliteBook x360|Core i5|8|t|8|ssd-1000|13|integrated|639900|hp-elitebook-x360-touch-intel-core-i5-8th-gen-8gb-ram-1tb-ssd-backlit-keyboard-fingerprint-sensor-windows-11-pro-bag-419301409.html
+HP EliteBook 840 G8|Core i5|11|t|8|ssd-512|14|integrated|610000|hp-elitebook-840-g8-11th-gen-intel-core-i5-512gb-ssd8gb-ram-touchscreen-backlit-keyboardfp-reader-windows-11-pro-bag-419686385.html
+HP EliteBook 840 G5|Core i5|8|t|8|ssd-256|14|integrated|480000|hp-elitebook-840-g5-intel-core-i5-8th-gen-8gb-ram-256gb-ssd-14-backlit-keyboard-laptop-420178019.html
+HP EliteBook x360 1040 G5|Core i5|8|t|8|ssd-512|14|integrated|526822|hp-elitebook-x360-1040-g5-8th-gen-intel-core-i5-8gb-ram-512gb-pcie-nvme-ssd-14-fhd-touchscreen-windows-11-pro-419820457.html
+HP Elite Dragonfly G1|Core i5|8|t|16|ssd-256|13|integrated|689000|hp-elite-dragonfly-g1-intel-core-i5-8th-gen-16gb-ram-256gb-ssd-13.3-touchscreen-backlit-keyboard-420178251.html
+Dell Latitude 3400|Core i5|8|t|16|ssd-256|14|integrated|410000|latitude-3400-intel-core-i5-8th-gen-16gb-ram-256gb-ssd-windows-11-mouse-dell-mpg12010060.html
+Dell Latitude 7480|Core i5|8|t|16|ssd-256|14|integrated|430000|latitude-7480-intel-core-i5-8th-gen-16gb-ram-256gb-ssd-windows-11-mouse-dell-mpg11928995.html
+HP EliteBook x360|Core i5|8|t|16|ssd-512|13|integrated|632900|hp-elitebook-x360-touch-intel-core-i5-8th-gen-16gb-ram-512gb-ssd-backlit-keyboard-fingerprint-sensor-windows-11-pro-bag-419301387.html
+HP EliteBook 840 G5|Core i5|8|t|16|ssd-512|14|integrated|448021|hp-elitebook-840-g5-intel-core-i5-8th-gen-16gb-ram-512gb-ssd-14-full-hd-windows-11-pro-optical-mouse-420250995.html
+Dell Latitude 7490|Core i5|8|t|16|ssd-512|14|integrated|460000|dell-latitude-7490-intel-core-i5-8th-gen-16gb-ram-512gb-ssd-14-fhd-backlit-keyboard-windows-11-pro-free-bag-419301350.html
+HP EliteBook 830 G6|Core i5|8|t|16|ssd-1000|13|integrated|570000|elitebook-830-g6-intel-core-i5-8th-gen-16gb-ram-1tb-ssd-backlit-keyboard-win-11-pro-hp-mpg7126868.html
+HP EliteBook 830 G6|Core i5|8|t|16|ssd-512|13|integrated|630000|elitebook-830-g6-intel-core-i5-8th-gen-16gb-ram-512-ssd-backlit-keyboard-win-11-pro-hp-mpg7578025.html
+HP EliteBook 840 G6|Core i5|8|m|8|ssd-512|14|integrated|460000|hp-elitebook-840-g6-intel-core-i5-8gb-ram512gb-ssd-backlit-keyboardwindows11-probag-260420159.html
+HP EliteBook 840 G8|Core i5|11|m|16|ssd-512|14|integrated|599000|hp-elitebook-840-g8-touchscreen-intel-core-i5-16gb-ram512ssd-win-11-pro-258710436.html
+HP EliteBook 830 G6|Core i5|8|m|16|ssd-1000|13|integrated|585000|hp-elitebook-830-g6-intel-core-i5-16gb-ram1tb-ssdbacklit-touchscreenfp-reader-wins-11-laptop-bag-319039756.html
+HP EliteBook 840 G5|Core i5|8|m|16|ssd-1000|14|integrated|570000|hp-elitebook-840-g5-intel-core-i5-16gb-ram1tb-ssdwin11bag-284749158.html
+HP EliteBook x360 1030 G3|Core i5|8|t|8|ssd-256|13|integrated|550000|hp-elitebook-x360-1030-g3-8th-gen-core-i5-8gb-ram-256gb-ssd-backlit-keyboard-fp-reader-win-11-pro-263522085.html
+HP EliteBook x360 1030 G2|Core i5|7|m|8|ssd-256|13|integrated|550000|elitebook-x360-1030-g2-touchscreen-core-i5-8gb-ram-256gb-ssd-backlit-keyboard-fp-reader-win-11-probag-hp-mpg11997799.html
+HP EliteBook 840 G8|Core i5|11|t|16|ssd-512|14|integrated|590000|elitebook-840-g8-11th-generation-core-i5-16gb-ram512gb-ssdbacklit-keyboardwindows-11-probag-hp-mpg11956966.html
+HP EliteBook 840 G5|Core i5|8|m|16|ssd-512|14|integrated|530000|hp-elitebook-840-g5-touchscreen-intel-core-i5-16gb-ram512gb-ssd-backlit-keyboardwindows11probag-260755836.html
+HP EliteBook 840 G6|Core i5|8|m|16|ssd-512|14|integrated|530000|hp-elitebook-840-g6-touchscreen-core-i5-16gb-ram512gb-ssdbacklit-keyboardwindows-11-probag-267586016.html
+Dell Latitude 7490|Core i7|8|m|16|ssd-512|14|integrated|530000|dell-latitude-7490-intel-core-i7-512gb-ssd16gb-ram-backlight-keyboardwin-11probag-262451451.html
+HP EliteBook 840 G5|Core i7|8|m|32|ssd-512|14|integrated|670000|hp-elitebook-840-g5-touchscreen-core-i7-32gb-ram512gb-ssdbacklit-keyboardfp-reader-win-11-probag-260416723.html
+HP EliteBook x360 1040 G8|Core i7|11|t|16|ssd-512|14|integrated|850000|elitebook-x360-1040-g8-11th-gen-touchscreen-intel-core-i7-16gb-ram512gb-ssdbacklight-keyboardwin11-probag-hp-mpg12018709.html
+HP EliteBook 840 G6|Core i7|8|m|32|ssd-512|14|integrated|680000|hp-elitebook-840-g6-touchscreen-core-i7-32gb-ram512gb-ssdbacklit-keyboardwindows-11-probag-313612254.html
+HP EliteBook 840 G6|Core i7|8|m|8|ssd-256|14|integrated|530000|hp-elitebook-840-g6-touchscreen-intel-core-i7-8gb-ram256gb-ssdbacklit-keyboardfp-reader-win-11-probag-341633373.html
+HP EliteBook 840 G6|Core i7|8|m|16|ssd-256|14|integrated|570000|hp-elitebook-840-g6-intel-core-i7-touchscreen-16gb-ram256gb-ssdbacklit-keyboardfp-reader-windows-11-pro-bag-418594531.html
+HP EliteBook 840 G5|Core i7|8|m|8|ssd-256|14|integrated|530000|hp-elitebook-840-g5-touchscreen-core-i7-8gb-ram256gb-ssdbacklit-keyboardwindows-11-probag-321296235.html
+HP EliteBook 830 G8|Core i7|11|t|16|ssd-512|13|integrated|700000|hp-elitebook-830-g8-intel-core-i7-11th-generation-16gb-ram512gb-ssd-win-11-pro-backlit-keyboardbag-419070534.html
+HP EliteBook x360 1030 G4|Core i7|8|m|16|ssd-512|13|integrated|709200|hp-elitebook-x360-1030-g4-touchscreen-core-i7-16gb-ram512gb-ssdbacklit-keyboardwindows-11-probag-321295744.html
+HP EliteBook 840 G6|Core i7|8|m|32|ssd-1000|14|integrated|800000|hp-elitebook-840-g6-intel-core-i7-touchscreen-32gb-ram1tb-ssdbacklit-keyboardfp-reader-windows-11-pro-bag-mouse-418594538.html
+HP EliteBook 840 G5|Core i7|8|m|16|ssd-1000|14|integrated|690000|hp-elitebook-840-g5-touchscreen-intel-core-i7-1tb-ssd16gb-rambacklit-keyboard-win-11-probag-262089339.html
+HP EliteBook 840 G8|Core i7|11|t|16|ssd-512|14|integrated|700000|hp-elitebook-840-g8-intel-core-i7-11th-generation-16gb-ram512gb-ssd-win-11-pro-backlit-keyboardbag-419696420.html
+Dell Latitude 7490|Core i7|8|t|16|ssd-512|14|integrated|546000|dell-latitude-7490-intel-core-i7-8th-gen-16gb-ram-512gb-ssd-backlight-keyboardwin-11-probag-420053406.html
+Dell Latitude 7420|Core i7|11|t|16|ssd-512|14|integrated|656408|dell-latitude-7420-i7-touch-11th-gen-intel-core-i7-16gb-ram-512gb-nvme-ssd-14-fhd-touchscreen-windows-11-pro-419820512.html
+Dell Latitude 7400|Core i7|8|m|16|ssd-512|14|integrated|640000|latitude-7400-touchscreen-core-i716gb-ram-512gb-ssdbacklight-keyboardwin-11-probag-dell-mpg11141953.html
+Dell Latitude 7490|Core i7|8|m|8|ssd-256|14|integrated|450000|dell-latitude-7490-intel-core-i7-8gb-ram256gb-ssd-face-id-backlight-keyboardwin-11-probag-418502866.html
+Dell Latitude 7490|Core i7|8|m|32|ssd-512|14|integrated|624000|latitude-7490-intel-core-i7-512gb-ssd32gb-ram-touchscreen-backlight-keyboard-windows-11-pro-laptop-stand-dell-mpg12041755.html
+Dell Latitude 3420|Core i7|11|t|16|ssd-512|14|integrated|1258000|dell-latitude-3420-14-fhd-11th-gen-intel-core-i7-1165g7-quad-core-16gb-ram-512gb-ssd-black-270119812.html
+Dell Latitude 7490|Core i7|8|m|16|ssd-256|14|integrated|550000|dell-latitude-7490-intel-core-i7-256gb-ssd16gb-ram-touchscreen-backlight-keyboard-windows-11-pro-laptop-stand-419292366.html
+Dell Precision 3551|Core i7|10|t|16|ssd-512|15.6|dedicated|900000|dell-precision-3551-intel-core-i7-10th-gen-16gb-ram-512gb-ssd-4gb-nvidia-graphics-backlit-keyboard-win-11-pro-free-bag-wireless-mouse-420260401.html
+Dell Latitude 5400|Core i7|8|m|8|ssd-256|14|integrated|430000|latitude-5400-intel-core-i7-8gb-ram256gb-ssd-face-id-backlight-keyboardwin-11-probag-dell-mpg12060886.html
+Dell Latitude 9410|Core i7|10|t|16|ssd-256|14|integrated|596545|dell-latitude-9410-intel-core-i7-touchscreen-10th-gen-16gb-ram-256gb-ssd-14-full-hd-touchscreen-windows-11-pro-420041880.html
+Lenovo ThinkPad P53s|Core i7|8|m|16|ssd-512|15.6|dedicated|1550000|lenovo-thinkpad-p53s-workstation-15-intel-core-i7-16gb-ram-512gb-pcie-ssd-fingerprint-reader-backlit-keyboard-2gb-nvidia-graphicswindows-10-pro-419792308.html
+Dell Latitude 3300|Core i3|8|m|8|ssd-512|13|integrated|280000|latitude-3300-intel-core-i3-512gb-ssd-8gb-ram-windows-11usblightmouse-dell-mpg12023046.html
+Dell Latitude 3380|Core i3|7|m|8|hdd-500|13|integrated|250000|latitude-3380-intel-core-i3-8gb-ram500gb-hdd-win-11-usblight-dell-mpg11985322.html
+Dell Latitude 3380|Core i3|7|m|8|ssd-512|13|integrated|300000|latitude-3380-intel-core-i3-8gb-ram512gb-ssd-win-11-bag-dell-mpg11452282.html
+Dell Latitude 3340|Core i3|4|m|8|hdd-500|13|integrated|260000|dell-latitude-3340-intel-core-i3-500gb-hdd-8gb-ram-windows-10-pro-418645749.html
+HP ProBook 430 G6|Core i3|8|m|8|ssd-256|13|integrated|450000|hp-probook-430-g6-touchscreen-core-i3-8-gb-ram-256gb-ssd-10th-gen-windows-11-usblight-420018749.html
+Dell Latitude 3300|Core i3|8|m|8|ssd-256|13|integrated|260000|latitude-3300-intel-core-i3-256gb-ssd-8gb-ram-windows-11usblight-dell-mpg12029664.html

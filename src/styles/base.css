@@ -1,0 +1,66 @@
+/* Design tokens and element defaults */
+:root {
+  --ink: #0f1b2d;
+  --ink-soft: #2c3a50;
+  --muted: #5b677a;
+  --line: #e2e7ee;
+  --line-strong: #cbd3de;
+  --surface: #f5f7fa;
+  --paper: #ffffff;
+  --green: #0e7c55;
+  --green-dark: #0a6343;
+  --green-soft: #e6f4ee;
+  --mint: #4fe0a3;
+  --amber: #8a5300;
+  --amber-soft: #fdf2dc;
+  --red: #b42318;
+  --red-soft: #fdecea;
+
+  --night: linear-gradient(125deg, #0b1626 0%, #112741 58%, #0d3f35 100%);
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --shadow: 0 1px 2px rgba(15, 27, 45, 0.05);
+  --shadow-lift: 0 12px 32px -12px rgba(15, 27, 45, 0.22);
+  --sidebar: 252px;
+
+  --display: 'Manrope Variable', 'Inter Variable', system-ui, sans-serif;
+  --body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  font-family: var(--body);
+  color: var(--ink);
+  background: var(--surface);
+  line-height: 1.55;
+  font-size: 15px;
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.25; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: 1.85rem; font-weight: 750; }
+h2 { font-size: 1.12rem; font-weight: 700; }
+h3 { font-size: 0.98rem; font-weight: 700; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 3px solid rgba(14, 124, 85, 0.5); outline-offset: 2px; }
+::selection { background: #c4ecd9; }
+
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.muted { color: var(--muted); }
+.fine { color: var(--muted); font-size: 0.82rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

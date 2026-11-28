@@ -1,0 +1,5 @@
+node_modules
+dist
+art/*.png
+art/render.log
+art/build.out

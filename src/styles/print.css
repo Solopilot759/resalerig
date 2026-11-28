@@ -1,0 +1,39 @@
+/* Print only the estimate itself */
+@page { margin: 10mm; }
+
+@media print {
+  :root { background: #fff; font-size: 10.5px; line-height: 1.4; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-shadow: none !important; }
+  .sidebar, .topbar, .scrim, .skip-link, .toast-region, .no-print, .page-header { display: none !important; }
+  .content { margin: 0; padding: 0; max-width: none; }
+  .content > * + * { margin-top: 0; }
+  .print-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; border-bottom: 2px solid var(--ink); }
+  .report > * + * { margin-top: 12px; }
+  .valuation { grid-template-columns: minmax(0, 1fr) auto; background: #fff; color: var(--ink); border: 1px solid var(--line-strong); padding: 16px 18px; border-radius: 10px; break-inside: avoid; }
+  .valuation > div:nth-child(2) { text-align: right; }
+  .valuation h2 + p, .valuation-label, .valuation-note, .scale-ends span { color: var(--muted); }
+  .valuation-price { color: var(--green); font-size: 2.6rem; }
+  .scale-track { background:
+      repeating-linear-gradient(90deg, #8b98ab 0 1px, transparent 1px 10%) left bottom / 100% 14px no-repeat; border-right-color: #8b98ab; }
+  .scale-marker { border-color: var(--green); background: var(--green); }
+  .scale-marker::before { background: var(--green); }
+  .scale-track { border-bottom-color: var(--green); }
+  .report-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 12px; }
+  .report-side { gap: 12px; align-content: start; }
+  .panel { padding: 14px; }
+  .panel > * + * { margin-top: 8px; }
+  .breakdown { margin-top: 8px !important; }
+  .breakdown li { grid-template-columns: minmax(110px, 1.2fr) minmax(40px, 1fr) 80px; gap: 8px; padding: 5px 0; }
+  .breakdown-track { grid-column: auto; grid-row: auto; }
+  .breakdown-amount { grid-column: auto; grid-row: auto; }
+  .spec-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 14px; }
+  .card, .disclaimer { break-inside: avoid; }
+  .valuation { gap: 8px 24px; padding: 12px 16px; }
+  .valuation-price { font-size: 2.3rem; }
+  .scale-track { height: 18px; }
+  .scale-ends { margin-top: 8px; }
+  .breakdown li { padding: 2px 0; }
+  .breakdown-label span { line-height: 1.25; }
+  .spec-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .disclaimer { padding: 8px 12px; }
+}
