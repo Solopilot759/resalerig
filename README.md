@@ -46,7 +46,6 @@ These errors are measured on the calibration listings, not on unseen prices.
 
 ## Notes
 
-- Prices are illustrative. They come from fixed rules, not machine learning.
 - Depreciation for older laptops is calibrated against a snapshot of Jumia Nigeria asking prices
   (27 November 2026), mostly HP and Dell business models. Amazon disallows automated access and
   Temu's pages returned no prices, so neither is included. Other amounts remain assumptions.
